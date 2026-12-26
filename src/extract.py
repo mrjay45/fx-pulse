@@ -1,6 +1,9 @@
 import time
 from decimal import Decimal
 import requests
+from logger import get_logger
+
+logger = get_logger("extract")
 
 API_URL = "https://api.frankfurter.dev/v2/rates"
 BASE_CURRENCY = "INR"
@@ -33,4 +36,4 @@ if __name__ == "__main__":
     rows = fetch_fx_rates()
     print(f"Fetched {len(rows)} rows:")
     for row in rows:
-        print(row)
+        logger.info(row)
