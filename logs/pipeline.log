@@ -1,0 +1,13 @@
+2026-12-27 17:59:57 | INFO     | pipeline | === FX-Pulse pipeline started ===
+2026-12-27 17:59:58 | INFO     | validate | DQ PASSED: 5 rows validate successful for quotes ['AED', 'EUR', 'GBP', 'JPY', 'USD']
+2026-12-27 17:59:58 | INFO     | load | CSV LOAD PASSED: Saved 5 total unique rows to data\fx_rates.csv.
+2026-12-27 18:05:31 | INFO     | pipeline | === FX-Pulse pipeline started ===
+2026-12-27 18:05:32 | INFO     | validate | DQ PASSED: 5 rows validate successful for quotes ['AED', 'EUR', 'GBP', 'JPY', 'USD']
+2026-12-27 18:05:32 | INFO     | load | CSV LOAD PASSED: Saved 5 total unique rows to data\fx_rates.csv.
+2026-12-27 18:05:33 | INFO     | load | POSTGRES LOAD PASSED: Upserted 5 rows into Supabase.
+2026-12-27 18:05:33 | INFO     | pipeline | === FX-Pulse pipeline completed ===
+2026-12-27 18:06:38 | INFO     | pipeline | === FX-Pulse pipeline started ===
+2026-12-27 18:06:39 | INFO     | validate | DQ PASSED: 5 rows validate successful for quotes ['AED', 'EUR', 'GBP', 'JPY', 'USD']
+2026-12-27 18:06:39 | INFO     | load | CSV LOAD PASSED: Saved 5 total unique rows to data\fx_rates.csv.
+2026-12-27 18:06:41 | INFO     | load | POSTGRES LOAD PASSED: Upserted 5 rows into Supabase.
+2026-12-27 18:06:41 | INFO     | pipeline | === FX-Pulse pipeline completed ===

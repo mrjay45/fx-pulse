@@ -1,7 +1,7 @@
 import time
 from decimal import Decimal
 import requests
-from logger import get_logger
+from src.logger import get_logger
 
 logger = get_logger("extract")
 
@@ -24,7 +24,7 @@ def fetch_fx_rates(max_retries: int = 3, timeout: int = 10) -> list[dict]:
         except (requests.Timeout, requests.ConnectionError) as exc:
             print(f"[Attempt {attempt}/{max_retries}] Network issue: {exc}")
             if attempt < max_retries:
-                time.sleep(2 ** attempt)
+                time.sleep(2**attempt)
             else:
                 raise
         except requests.HTTPError as exc:
