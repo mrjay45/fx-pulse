@@ -21,3 +21,8 @@
 2026-12-28 16:26:09 | INFO     | load | CSV LOAD PASSED: Saved 7 total unique rows to data/fx_rates.csv.
 2026-12-28 16:26:10 | INFO     | load | POSTGRES LOAD PASSED: Upserted 5 rows into Supabase.
 2026-12-28 16:26:10 | INFO     | pipeline | === FX-Pulse pipeline completed ===
+2026-12-29 11:28:46 | INFO     | pipeline | === FX-Pulse pipeline started ===
+2026-12-29 11:28:46 | INFO     | validate | DQ PASSED: 5 rows validate successful for quotes ['AED', 'EUR', 'GBP', 'JPY', 'USD']
+2026-12-29 11:28:46 | INFO     | load | CSV LOAD PASSED: Saved 12 total unique rows to data/fx_rates.csv.
+2026-12-29 11:28:47 | INFO     | load | POSTGRES LOAD PASSED: Upserted 5 rows into Supabase.
+2026-12-29 11:28:47 | INFO     | pipeline | === FX-Pulse pipeline completed ===
